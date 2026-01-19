@@ -1,0 +1,71 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+data/
+eggs/
+.eggs/
+.claude/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+*.cover
+
+# Logs
+logs/
+*.log
+
+# Data
+data/chroma_db/
+data/*.xlsx
+!data/test.xlsx
+
+# Output
+output/
+
+# Config (保护API密钥)
+config/config.yaml
+!config/config.yaml.example
+
+# Models cache
+.cache/
+models/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp

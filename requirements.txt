@@ -1,0 +1,38 @@
+# Excel处理
+pandas==2.0.3
+openpyxl==3.1.2
+
+# 向量数据库
+Chroma==0.2.0
+chroma-hnswlib==0.7.3
+chromadb==0.4.13
+
+# 向量化模型
+sentence-transformers==2.3.1
+FlagEmbedding==1.2.3
+
+# LLM接口
+openai==1.82.1
+
+# 文本处理
+jieba==0.42.1
+
+# BM25关键词检索
+rank-bm25==0.2.2
+
+# 配置文件
+pyyaml==6.0.1
+
+# 日志
+loguru==0.7.2
+
+# 测试
+pytest==7.4.3
+pytest-cov==4.1.0
+
+# 工具
+tqdm==4.66.1
+numpy==1.24.3
+
+torch==2.6.0+cu118
+posthog==5.4.0
